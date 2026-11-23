@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/maltarodrigo5051-blip/RP-Developer/blob/main/cv/Rodrigo%20Poveda%20Malta%20-%20Resume.pdf"><img src="https://img.shields.io/badge/My_Resume-FFD700?style=for-the-badge&logo=readthedocs&logoColor=000" alt="My Resume"/></a>
+  <a href="cv/Rodrigo%20Poveda%20Malta%20-%20Resume.pdf"><img src="https://img.shields.io/badge/My_Resume-FFD700?style=for-the-badge&logo=readthedocs&logoColor=000" alt="My Resume"/></a>
   <a href="https://www.linkedin.com/in/rodrigo-poveda-dev/"><img src="https://img.shields.io/badge/LinkedIn-0d0d0d?style=for-the-badge&logo=linkedin&logoColor=FFD700" alt="LinkedIn"/></a>
   <a href="mailto:maltarodrigo5051@gmail.com"><img src="https://img.shields.io/badge/Email-0d0d0d?style=for-the-badge&logo=gmail&logoColor=FFD700" alt="Email"/></a>
   <a href="https://www.twitch.tv/rodrigo7oo"><img src="https://img.shields.io/badge/Twitch-0d0d0d?style=for-the-badge&logo=twitch&logoColor=FFD700" alt="Twitch"/></a>
@@ -20,12 +20,12 @@
 
 <img src="assets/about.svg" height="44"/>
 
-I'm a **full stack developer** from Chinandega, Nicaragua, and a 3rd-year **Systems Engineering** student (UACH). Since 2023 I've built and sold websites for local businesses, handling each project end to end: understanding the client, designing, coding and delivering on time.
+I'm a **full stack developer** from Nicaragua and a 3rd-year **Systems Engineering** student (UACH). Since 2023 I've built and sold websites for local businesses, handling each project end to end: understanding the client, designing, coding and delivering on time.
 
 - ⚡ I build **online stores with payments**, **booking systems** and **AI-powered apps**
 - 🤖 I work with **Claude Code** and APIs like **Stripe** and **Gemini**
 - 🎮 Currently learning **game development**
-- 💼 **Open to remote jobs and freelance projects**
+- 💼 **Open to working on new projects**
 
 <img src="assets/divider.svg" width="100%"/>
 
@@ -73,6 +73,7 @@ I'm a **full stack developer** from Chinandega, Nicaragua, and a 3rd-year **Syst
       <a href="https://maltarodrigo5051-blip.github.io/paginas-web/padita-motors/">Live demo →</a>
     </td>
     <td width="50%" valign="top">
+      <a href="https://github.com/maltarodrigo5051-blip/sistemas/tree/main/lector-de-codigo-de-barra"><img src="assets/proyectos/punto-de-venta.jpg" alt="Point of sale"/></a>
       <h3>🧾 Point of sale</h3>
       Desktop checkout system with <b>barcode scanner</b>, inventory and database.<br/>
       <code>Python</code> <code>SQLite</code><br/>
@@ -96,7 +97,7 @@ I'm a **full stack developer** from Chinandega, Nicaragua, and a 3rd-year **Syst
 <img src="assets/stats.svg" height="44"/>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=maltarodrigo5051-blip&show_icons=true&locale=en&hide_border=false&bg_color=0d0d0d&title_color=FFD700&icon_color=FFD700&text_color=E6E6E6&border_color=B8860B&rank_icon=github" alt="Stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=maltarodrigo5051-blip&show_icons=true&locale=en&hide_border=false&bg_color=0d0d0d&title_color=FFD700&icon_color=FFD700&text_color=E6E6E6&border_color=B8860B&rank_icon=github&hide=stars,prs,issues,contribs&include_all_commits=true" alt="Stats"/>
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=maltarodrigo5051-blip&layout=compact&locale=en&bg_color=0d0d0d&title_color=FFD700&text_color=E6E6E6&border_color=B8860B" alt="Languages"/>
 </p>
 <p align="center">
@@ -106,5 +107,5 @@ I'm a **full stack developer** from Chinandega, Nicaragua, and a 3rd-year **Syst
 <img src="assets/divider.svg" width="100%"/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=FFD700&center=true&vCenter=true&width=600&lines=Got+a+project%3F+Let%27s+talk+%E2%9A%A1;Available+for+remote+work;Thanks+for+visiting+my+profile" alt="Let's talk"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=FFD700&center=true&vCenter=true&width=600&lines=Got+a+project%3F+Let%27s+talk+%E2%9A%A1;Open+to+new+projects;Thanks+for+visiting+my+profile" alt="Let's talk"/>
 </p>
