@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="cv/Rodrigo%20Poveda%20Malta%20-%20CV.pdf"><img src="https://img.shields.io/badge/Mi_CV-FFD700?style=for-the-badge&logo=readthedocs&logoColor=000" alt="Mi CV"/></a>
+  <a href="cv/Rodrigo%20Poveda%20Malta%20-%20CV%20Espanol.pdf"><img src="https://img.shields.io/badge/Mi_CV-FFD700?style=for-the-badge&logo=readthedocs&logoColor=000" alt="Mi CV"/></a>
   <a href="https://www.linkedin.com/in/rodrigo-poveda-dev/"><img src="https://img.shields.io/badge/LinkedIn-0d0d0d?style=for-the-badge&logo=linkedin&logoColor=FFD700" alt="LinkedIn"/></a>
   <a href="mailto:maltarodrigo5051@gmail.com"><img src="https://img.shields.io/badge/Correo-0d0d0d?style=for-the-badge&logo=gmail&logoColor=FFD700" alt="Correo"/></a>
   <a href="https://www.twitch.tv/rodrigo7oo"><img src="https://img.shields.io/badge/Twitch-0d0d0d?style=for-the-badge&logo=twitch&logoColor=FFD700" alt="Twitch"/></a>
